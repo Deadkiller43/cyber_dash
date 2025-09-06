@@ -1,0 +1,32 @@
+Enterprise AI Security Monitor - Video Recording Script Summary
+
+1. Introduction:
+   - Introduce the dashboard as a real-time security monitoring system with AI bias awareness.
+
+2. Key Metrics Overview:
+   - Packets/sec: shows traffic volume.
+   - Bandwidth: shows usage in Mbps.
+   - Attack Risk: highlights duration and severity.
+   - AI Confidence: shows system confidence level.
+
+3. Real-time Security Analysis:
+   - Network Traffic Pattern: blue = normal, red markers = anomalies.
+   - Bandwidth Utilization: correlates spikes with anomalies.
+   - Source IP Distribution: identifies unique IPs, useful for spotting DDoS.
+
+4. AI Bias Monitoring:
+   - Red rows = biased decisions.
+   - Orange rows = cleared.
+   - Shows detection rate and confidence.
+
+5. Interactive Features:
+   - Auto Refresh toggle.
+   - Time Window selection.
+   - Alert Thresholds.
+   - Real-time log updates.
+
+6. Security Features:
+   - Real-time anomaly detection.
+   - AI bias awareness.
+   - Automated alerts.
+   - Continuous monitoring.
